@@ -1,0 +1,6 @@
+# Build gerado pelo .Net
+bin/
+obj/
+
+# VS Code
+.vscode/
